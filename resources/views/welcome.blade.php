@@ -33,7 +33,7 @@
 
         <form
           method="POST"
-          {{-- action="{{ route('file.upload') }}" --}}
+          action="{{ route('file.upload') }}"
           enctype="multipart/form-data"
           class="space-y-5"
         >
